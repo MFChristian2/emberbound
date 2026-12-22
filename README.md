@@ -1,2 +1,2 @@
-# emberboundprototype
-My EMBERBOUND game
+# prototype
+My PROTOTYPE 
