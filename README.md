@@ -1,2 +1,2 @@
-# emberbound
+# emberboundprototype
 My EMBERBOUND game
